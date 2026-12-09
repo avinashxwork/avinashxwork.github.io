@@ -4,374 +4,586 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Avinash N | AI Evaluation & Quality Specialist</title>
-<meta name="description" content="Avinash N: AI evaluation and quality specialist with 2.5+ years in LLM post-training (RLHF, SFT, red teaming) in Tamil and English.">
+<meta name="description" content="Avinash N: AI evaluation and quality specialist with 2.5+ years in LLM post-training and human data (RLHF, SFT, red teaming) in Tamil and English.">
 <meta property="og:title" content="Avinash N | AI Evaluation & Quality Specialist">
-<meta property="og:description" content="LLM post-training (RLHF, SFT, red teaming) in Tamil and English. Led a 15-member team from 34% to 95%+ QC quality in four months.">
+<meta property="og:description" content="LLM evaluation and human data (RLHF, SFT, red teaming) in Tamil and English. Led a 15-member team from 34% to 95%+ QC quality in four months.">
 <meta property="og:url" content="https://avinashxwork.github.io/">
 <meta property="og:type" content="profile">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://avinashxwork.github.io/media/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Avinash N, AI Evaluation &amp; Quality Specialist. Team QC pass rate raised from 34% to 95%+ in 4 months.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://avinashxwork.github.io/media/og-image.png">
+<link rel="canonical" href="https://avinashxwork.github.io/">
+<meta name="theme-color" content="#faf9f8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1f1f1f" media="(prefers-color-scheme: dark)">
 <link rel="icon" type="image/x-icon" href="media/favicon.ico">
+<link rel="apple-touch-icon" href="media/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Avinash N",
+  "jobTitle": "AI Evaluation & Quality Specialist",
+  "url": "https://avinashxwork.github.io/",
+  "email": "mailto:avinashxwork@gmail.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Coimbatore", "addressCountry": "IN" },
+  "knowsLanguage": ["Tamil", "English"],
+  "knowsAbout": ["LLM evaluation", "Human data", "RLHF", "SFT", "Red teaming", "Preference ranking", "Annotation QA", "Indic-language evaluation", "Quality assurance"],
+  "sameAs": [
+    "https://www.linkedin.com/in/avinashxwork/",
+    "https://github.com/avinashxwork",
+    "https://medium.com/@avinashxwork"
+  ]
+}
+</script>
+<script>
+  /* Follow the device's theme unless the visitor picked one; apply before the page paints */
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('theme'); } catch (e) {}
+    var sys = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches;
+    if (t === 'dark' || (t !== 'light' && sys)) document.documentElement.setAttribute('data-theme', 'dark');
+  })();
+</script>
 <style>
+  /* ---------- Colours: five greys and one accent per theme; everything else is mixed from them ---------- */
   :root {
-    --bg: #faf8f4;
-    --panel: #ffffff;
-    --ink: #1c1b19;
-    --muted: #6b675f;
-    --faint: #9a958b;
-    --line: #e7e2d8;
-    --accent: #c8501f;
-    --accent-soft: #fbeee6;
-    --serif: "Fraunces", Georgia, serif;
+    color-scheme: light;
+    --bg: #faf9f8;
+    --surface-solid: #ffffff;
+    --ink: #242424;
+    --body: #424242;
+    --muted: #616161;
+    --accent: #0f6cbd;
+    --on-accent: #ffffff;
+    --shadow-tint: rgba(0, 0, 0, 0.10);
+    --display: "Space Grotesk", "Inter", system-ui, sans-serif;
     --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
-    --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
   }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
+  @media screen {
+    html[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #1f1f1f;
+      --surface-solid: #292929;
+      --ink: #f5f5f5;
+      --body: #d1d1d1;
+      --muted: #adadad;
+      --accent: #479ef5;
+      --on-accent: #0a0a0a;
+      --shadow-tint: rgba(0, 0, 0, 0.4);
+    }
+  }
+  :root, html[data-theme="dark"] {
+    --line: color-mix(in srgb, var(--ink) 11%, var(--surface-solid));
+    --dot: color-mix(in srgb, var(--ink) 45%, var(--bg));
+    --panel: color-mix(in srgb, var(--ink) 4%, var(--bg));
+    --accent-dark: color-mix(in srgb, var(--accent) 80%, var(--ink));
+    --accent-soft-line: color-mix(in srgb, var(--accent) 28%, var(--bg));
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; background: var(--bg); }
   body {
     margin: 0;
     background: var(--bg);
     color: var(--ink);
-    font: 15.5px/1.6 var(--sans);
+    font: 16px/1.6 var(--sans);
     -webkit-font-smoothing: antialiased;
   }
-  a { color: inherit; text-decoration-color: var(--line); text-underline-offset: 3px; }
+  a { color: inherit; text-decoration-color: var(--line); text-underline-offset: 3px; transition: color 0.2s ease; }
   a:hover { color: var(--accent); text-decoration-color: var(--accent); }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+  .skip { position: absolute; left: -9999px; }
+  .skip:focus { left: 12px; top: 12px; background: var(--surface-solid); padding: 8px 12px; border: 1px solid var(--accent); z-index: 30; }
 
-  .wrap {
-    max-width: 1120px;
-    margin: 0 auto;
-    padding: 64px 32px 80px;
-    display: grid;
-    grid-template-columns: 300px 1fr;
-    gap: 64px;
+  /* ---------- theme switch cross-fade ---------- */
+  ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.35s; animation-timing-function: ease; }
+  .theme-toggle { view-transition-name: theme-toggle; }
+  ::view-transition-old(theme-toggle) { display: none; }
+  ::view-transition-new(theme-toggle), ::view-transition-group(theme-toggle) { animation: none; }
+  html.theme-anim, html.theme-anim * { transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease !important; }
+  @media (prefers-reduced-motion: reduce) {
+    ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
+    html.theme-anim, html.theme-anim * { transition: none !important; }
   }
 
-  /* ---------- sidebar ---------- */
-  aside { position: sticky; top: 48px; align-self: start; }
-  .name {
-    font: 600 44px/1.05 var(--serif);
-    letter-spacing: -0.02em;
-    margin: 0 0 10px;
-  }
-  .role { color: var(--accent); font-weight: 500; margin: 0 0 8px; }
-  .loc { display: flex; gap: 6px; align-items: flex-start; color: var(--muted); font-size: 13.5px; line-height: 1.45; margin: 0 0 22px; }
-  .loc svg { width: 14px; height: 14px; fill: currentColor; flex: none; margin-top: 2px; }
-  .links { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
-  .links a {
-    display: inline-flex; align-items: center; gap: 6px;
-    font: 500 13px/1 var(--sans);
-    padding: 8px 12px;
+  .page { max-width: 1440px; margin: 0 auto; padding: 40px clamp(16px, 4vw, 48px) 48px; }
+
+  /* ---------- plain cards ---------- */
+  .card-plain {
+    background: var(--surface-solid);
     border: 1px solid var(--line);
-    border-radius: 999px;
-    background: var(--panel);
-    text-decoration: none;
+    box-shadow: 0 1px 2px var(--shadow-tint);
   }
-  .links a:hover { border-color: var(--accent); }
-  .links a.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
-  .links a.primary:hover { background: #a8421a; color: #fff; }
+
+  /* ---------- header ---------- */
+  .top { position: relative; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 16px 32px; }
+  .top-side { display: flex; align-items: flex-start; gap: 16px; }
+  .status { display: flex; align-items: flex-start; gap: 8px; margin: 10px 0 0; font-size: 14.5px; color: var(--body); }
+  .status b { color: var(--ink); font-weight: 600; }
+  .status .live { width: 8px; height: 8px; margin-top: 7px; border-radius: 50%; background: #16a34a; flex: none; }
+  html[data-theme="dark"] .status .live { background: #4ade80; }
+  .name { margin: 0; font: 700 40px/1.05 var(--display); letter-spacing: -0.03em; }
+  .role { margin: 6px 0 0; color: var(--body); font-weight: 600; font-size: 17px; }
+  .loc { display: flex; gap: 6px; align-items: center; margin: 6px 0 0; color: var(--muted); font-size: 14px; }
+  .loc svg { width: 14px; height: 14px; fill: currentColor; flex: none; }
+
+  /* theme switch */
+  .theme-toggle {
+    --tw: 60px; --th: 30px; --kw: 24px; --pad: 3px;
+    position: relative; flex: none;
+    width: var(--tw); height: var(--th); padding: 0; border: 0; cursor: pointer;
+    border-radius: 999px; background-color: var(--panel);
+    box-shadow: inset 0 0 0 1px var(--line);
+  }
+  .theme-toggle .knob {
+    position: absolute; top: var(--pad); left: var(--pad);
+    width: var(--kw); height: var(--kw); border-radius: 50%;
+    display: grid; place-items: center; background: var(--surface-solid);
+    box-shadow: 0 1px 3px var(--shadow-tint);
+    transition: transform 0.3s ease;
+  }
+  .theme-toggle .knob svg {
+    grid-area: 1 / 1; width: 14px; height: 14px; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+    stroke: var(--muted); transition: opacity 0.2s ease;
+  }
+  .theme-toggle .moon { opacity: 0; }
+  .theme-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+  html[data-theme="dark"] .theme-toggle .knob { transform: translateX(calc(var(--tw) - var(--kw) - 2 * var(--pad))); }
+  html[data-theme="dark"] .theme-toggle .knob svg { stroke: var(--ink); }
+  html[data-theme="dark"] .theme-toggle .sun { opacity: 0; }
+  html[data-theme="dark"] .theme-toggle .moon { opacity: 1; }
+  @media (prefers-reduced-motion: reduce) { .theme-toggle .knob, .theme-toggle .knob svg { transition: none; } }
+
+  .links { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 0; }
+  .links a, .links button {
+    display: inline-flex; align-items: center; gap: 6px; min-height: 38px;
+    font: 500 14px/1 var(--sans); padding: 0 14px;
+    border-radius: 999px; text-decoration: none;
+  }
+  .links a.card-plain { box-shadow: none; }
+  .links button { border: 0; color: inherit; cursor: pointer; }
+  .links a:hover, .links button:hover { color: var(--accent); }
+  .split { display: inline-flex; border-radius: 999px; }
+  .links .split a.primary { border-radius: 999px 0 0 999px; }
+  .links .split .copy {
+    position: relative; padding: 0 14px 0 12px; border-radius: 0 999px 999px 0;
+    background: var(--accent); color: var(--on-accent);
+    box-shadow: inset 1px 0 0 rgba(255, 255, 255, 0.28); transition: background-color 0.2s ease;
+  }
+  html[data-theme="dark"] .links .split .copy { box-shadow: inset 1px 0 0 rgba(0, 0, 0, 0.22); }
+  .links .split .copy:hover { background: var(--accent-dark); color: var(--on-accent); }
+  .copy svg { width: 14px; height: 14px; }
+  .copy .ic-ok { display: none; }
+  .copy.done .ic-copy { display: none; }
+  .copy.done .ic-ok { display: block; }
+  .copy .tip {
+    position: absolute; left: 50%; bottom: calc(100% + 8px); transform: translateX(-50%);
+    padding: 5px 8px; border-radius: 6px; white-space: nowrap; pointer-events: none;
+    background: var(--ink); color: var(--bg); font: 500 12px/1.2 var(--sans);
+    opacity: 0; transition: opacity 0.15s ease;
+  }
+  .copy:hover .tip, .copy:focus-visible .tip, .copy.show .tip { opacity: 1; }
+  .links a.primary { background: var(--accent); color: var(--on-accent); }
+  .links a.primary:hover { background: var(--accent-dark); color: var(--on-accent); }
+  .links a.dl { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 45%, transparent); }
+  .links a.dl:hover { color: var(--accent-dark); }
   .links svg { width: 14px; height: 14px; fill: currentColor; }
 
-  .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 28px; }
-  .stat { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
-  .stat b { display: block; font: 600 24px/1.1 var(--serif); color: var(--accent); }
-  .stat.wide { grid-column: 1 / -1; background: var(--accent-soft); border-color: #f1d3c2; }
-  .stat.wide b { font-size: 32px; }
-  .stat span { font-size: 12.5px; color: var(--muted); line-height: 1.35; display: block; margin-top: 4px; }
+  .stats { display: grid; grid-template-columns: 1.9fr repeat(4, 1fr); gap: 0; margin: 28px 0 0; padding: 18px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .stat { padding: 2px 24px; border-left: 1px solid var(--line); display: flex; flex-direction: column; justify-content: flex-start; gap: 6px; }
+  .stat b, .when, .rwhen, .card .metric { font-variant-numeric: tabular-nums; }
+  .stat b { display: block; font: 600 24px/1.1 var(--display); letter-spacing: -0.02em; }
+  .stat > span { display: block; margin-top: 4px; font-size: 13.5px; line-height: 1.4; color: var(--muted); }
+  .stat:first-child { padding-left: 0; border-left: 0; }
+  .stat.wide b { color: var(--accent); font-size: 26px; }
 
-  nav.toc { border-top: 1px solid var(--line); padding-top: 18px; }
-  nav.toc a {
-    display: block; padding: 4px 0;
-    font: 400 13px/1.4 var(--mono);
-    color: var(--muted); text-decoration: none;
-  }
-  nav.toc a:hover { color: var(--accent); }
+  /* 34% -> 95% bar, static */
+  .meter { position: relative; height: 6px; margin: 12px 0; border-radius: 999px; background: var(--accent-soft-line); }
+  .meter .fill { position: absolute; left: 0; top: 0; bottom: 0; width: 95%; border-radius: inherit; background: var(--accent); }
+  .meter .tick { position: absolute; top: -3px; bottom: -3px; width: 2px; border-radius: 1px; background: var(--ink); }
+  .meter .start { left: 34%; opacity: 0.3; }
+  .meter .goal { left: 85%; opacity: 0.7; }
 
-  /* ---------- main ---------- */
-  main section { margin-bottom: 56px; scroll-margin-top: 32px; }
+  /* ---------- sections ---------- */
+  main { margin-top: 8px; }
+  .row { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 0 56px; }
+  .row > section { align-self: start; }
+  main section { margin-top: 48px; scroll-margin-top: 24px; }
+  main section#experience, main section#projects { margin-top: 64px; }
   h2 {
-    font: 500 12px/1 var(--mono);
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--faint);
-    margin: 0 0 20px;
-    display: flex; align-items: center; gap: 12px;
+    font: 600 12.5px/1 var(--sans); letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 8px;
+    display: flex; align-items: center; gap: 10px;
   }
   h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
-  .about { font-size: 18px; line-height: 1.65; margin: 0; max-width: 62ch; }
+  .sec-title { margin: 0 0 18px; font: 600 22px/1.25 var(--display); letter-spacing: -0.02em; color: var(--ink); }
+  .about { font-size: 16px; line-height: 1.65; margin: 0; color: var(--body); }
 
-  .skills { display: grid; gap: 16px; }
-  .skill-row { display: grid; grid-template-columns: 170px 1fr; gap: 16px; align-items: start; }
-  .skill-row h3 { font: 600 14px/1.9 var(--sans); margin: 0; }
-  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
-  .chips span {
-    font-size: 13px; line-height: 1;
-    padding: 7px 10px;
-    border-radius: 6px;
-    background: var(--panel);
-    border: 1px solid var(--line);
-  }
+  /* skills: one plain line per group, separated by hairlines */
+  .skills { margin: 0; }
+  .skill-row { display: grid; grid-template-columns: 120px 1fr; gap: 16px; padding: 11px 0; border-top: 1px solid var(--line); }
+  .skill-row:last-child { border-bottom: 1px solid var(--line); }
+  .skill-row dt { font: 600 14px/1.6 var(--sans); color: var(--ink); }
+  .skill-row dd { margin: 0; font-size: 15.5px; line-height: 1.6; color: var(--body); }
 
-  .job {
-    display: grid; grid-template-columns: 130px 1fr; gap: 24px;
-    padding: 22px 0;
-    border-top: 1px solid var(--line);
+  /* experience */
+  .exp-note { margin: -6px 0 14px; color: var(--muted); font-size: 14px; }
+  .job { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 28px; padding: 26px 0; border-top: 1px solid var(--line); }
+  .job:last-child { border-bottom: 1px solid var(--line); }
+  .job .side { position: sticky; top: 24px; align-self: start; }
+  .job .side .when { margin-top: 4px; }
+  .when { font: 400 13px/1.9 var(--sans); color: var(--muted); white-space: nowrap; }
+  .when .now { color: var(--accent); font-weight: 600; }
+  .company { margin: 0; font: 600 17px/1.35 var(--display); letter-spacing: -0.01em; }
+  .tag {
+    display: table; margin-top: 6px;
+    font: 500 12px/1 var(--sans); letter-spacing: 0.04em; text-transform: uppercase;
+    color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 4px 8px;
   }
-  .job:first-of-type { border-top: 0; padding-top: 0; }
-  .when { font: 400 12.5px/1.9 var(--mono); color: var(--faint); white-space: nowrap; }
-  .when .now { color: var(--accent); }
-  .job h3 { margin: 0; font: 600 17px/1.4 var(--sans); }
-  .job .co { color: var(--muted); font-weight: 400; }
-  .job .note { margin: 6px 0 0; color: var(--muted); font-size: 14px; font-style: italic; }
-  .job h4 {
-    margin: 16px 0 0;
-    font: 500 11.5px/1 var(--mono); letter-spacing: 0.1em; text-transform: uppercase;
-    color: var(--accent);
-  }
-  .job ul { margin: 10px 0 0; padding: 0; list-style: none; }
-  .job li { position: relative; padding-left: 18px; margin: 7px 0; }
-  .job li::before {
-    content: ""; position: absolute; left: 2px; top: 0.72em;
-    width: 6px; height: 6px; border-radius: 50%; background: var(--line);
-  }
+  .roles { margin-top: 4px; }
+  .roles.multi { position: relative; padding-left: 20px; }
+  .roles.multi::before { content: ""; position: absolute; left: 4px; top: 8px; bottom: 12px; width: 2px; border-radius: 1px; background: var(--line); }
+  .pos + .pos { margin-top: 18px; }
+  .roles.multi .pos { position: relative; }
+  .roles.multi .pos::before { content: ""; position: absolute; left: -20px; top: 7px; width: 10px; height: 10px; border-radius: 50%; background: var(--surface-solid); border: 2px solid var(--dot); }
+  .roles.multi .pos.current::before { border-color: var(--ink); background: var(--ink); }
+  .rtitle { margin: 0; font: 600 16px/1.45 var(--sans); }
+  .rtitle .rwhen { margin-left: 8px; font: 400 13px/1 var(--sans); color: var(--muted); white-space: nowrap; }
+  .rtitle .rwhen .now { color: var(--accent); font-weight: 600; }
+  .note { margin: 2px 0 0; color: var(--muted); font-size: 14px; font-style: italic; }
+  .sub { margin: 12px 0 0; font: 600 12px/1 var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+  .job ul { margin: 6px 0 0; padding: 0; list-style: none; color: var(--body); }
+  .job li { position: relative; padding-left: 16px; margin: 5px 0; font-size: 15.5px; }
+  .job li::before { content: ""; position: absolute; left: 2px; top: 0.72em; width: 5px; height: 5px; border-radius: 50%; background: var(--dot); }
 
-  .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-  .card {
-    background: var(--panel); border: 1px solid var(--line); border-radius: 14px;
-    padding: 20px 22px; display: flex; flex-direction: column;
-  }
-  .card h3 { margin: 0 0 4px; font: 600 16.5px/1.35 var(--sans); }
-  .card .metric { font: 500 12.5px/1.4 var(--mono); color: var(--accent); margin: 0 0 10px; }
-  .card p { margin: 0 0 14px; font-size: 14.5px; color: #3a3834; }
-  .card a { margin-top: auto; font: 500 13px/1 var(--sans); }
+  /* projects */
+  .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .card { position: relative; border-radius: 14px; padding: 20px 22px; display: flex; flex-direction: column; }
+  .card .kind { font: 600 12px/1 var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 2px 0 10px; }
+  .card h3 { margin: 0 0 4px; font: 600 17px/1.35 var(--sans); }
+  .card .metric { font: 600 13.5px/1.4 var(--sans); color: var(--accent); margin: 0 0 10px; }
+  .card p { margin: 0 0 12px; font-size: 15px; color: var(--body); }
+  .card p:last-child { margin-bottom: 0; }
+  .card a { margin-top: auto; font: 500 14px/1 var(--sans); }
+  .card a::before { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+  .card:has(a) { transition: border-color 0.2s ease; }
+  .card:has(a):hover { border-color: var(--accent); }
+  .card:has(a):hover a { color: var(--accent); }
 
-  .simple { display: grid; grid-template-columns: 130px 1fr; gap: 6px 24px; }
+  /* education */
+  .simple { display: grid; grid-template-columns: 230px 1fr; gap: 4px 28px; padding: 22px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
   .simple .when { padding-top: 1px; }
-  .simple div p { margin: 0 0 14px; }
+  .simple div p { margin: 0 0 12px; font-size: 16px; }
   .simple div p:last-child { margin-bottom: 0; }
   .simple .muted { color: var(--muted); }
 
-  footer { color: var(--faint); font: 400 12.5px/1.6 var(--mono); border-top: 1px solid var(--line); padding-top: 18px; }
+  strong { font-weight: 600; }
+  footer.foot { margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--line); }
+  footer.foot p { margin: 0; color: var(--muted); font-size: 14px; }
 
-  /* ---------- tablet & phone ---------- */
-  @media (max-width: 900px) {
-    .wrap { grid-template-columns: 1fr; gap: 40px; padding: 40px 22px 64px; }
-    aside { position: static; }
-    nav.toc { display: none; }
-    .stats { grid-template-columns: repeat(4, 1fr); }
-    .stat.wide { grid-column: 1 / -1; }
+  /* justified body text; hyphenation keeps word gaps even */
+  .about, .job li, .note, .card p, .edu-extra li { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  .edu-extra { margin: 8px 0 14px; padding: 0; list-style: none; color: var(--body); }
+  .edu-extra li { position: relative; padding-left: 16px; margin: 4px 0; font-size: 15.5px; }
+  .edu-extra li::before { content: ""; position: absolute; left: 2px; top: 0.72em; width: 5px; height: 5px; border-radius: 50%; background: var(--dot); }
+
+  /* ---------- smaller screens ---------- */
+  @media (max-width: 960px) {
+    .job { grid-template-columns: 170px minmax(0, 1fr); gap: 18px; }
+    .stats { grid-template-columns: repeat(2, 1fr); row-gap: 18px; }
+    .stat.wide { grid-column: 1 / -1; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+    .stat:nth-child(even) { padding-left: 0; border-left: 0; }
+    .simple { grid-template-columns: 170px 1fr; gap: 4px 18px; }
+    .projects { grid-template-columns: 1fr; }
+    .row { grid-template-columns: 1fr; }
   }
   @media (max-width: 620px) {
-    body { font-size: 15px; }
-    .name { font-size: 36px; }
-    .stats { grid-template-columns: 1fr 1fr; }
-    .about { font-size: 16.5px; }
-    .skill-row { grid-template-columns: 1fr; gap: 8px; }
-    .job, .simple { grid-template-columns: 1fr; gap: 4px; }
-    .simple { gap: 0; }
-    .simple .when { margin-top: 10px; }
+    .about, .job li, .note, .card p, .edu-extra li { text-align: left; }
+    .name { font-size: 32px; }
+    .top > div:first-child { padding-right: 76px; }
+    .job { padding: 20px 0; }
+    .job .side { position: static; }
+    .theme-toggle { position: absolute; top: 0; right: 0; }
+    .skill-row { grid-template-columns: 1fr; gap: 6px; }
+    .job, .simple { grid-template-columns: 1fr; gap: 6px; }
+    .simple { gap: 0; padding: 18px 0; }
+    .simple .when { margin-top: 12px; }
     .simple .when:first-child { margin-top: 0; }
-    .projects { grid-template-columns: 1fr; }
   }
 
-  /* ---------- print (browser Ctrl+P) ---------- */
+  /* ---------- print (browser Ctrl+P, and the PDF résumé) ---------- */
   @media print {
-    @page { margin: 14mm 14mm; }
-    body { background: #fff; font-size: 10.5pt; line-height: 1.45; }
-    .wrap { display: block; padding: 0; max-width: none; }
-    aside { position: static; }
-    .name { font-size: 26pt; margin-bottom: 4px; }
-    .role { margin-bottom: 8px; }
-    .links a, .links a.primary { border: 0; padding: 0 10px 0 0; background: none; color: var(--ink); }
-    .links svg, nav.toc, .stats { display: none; }
-    .links { margin-bottom: 14px; }
+    @page { margin: 13mm 14mm; }
+    html, body { background: #fff !important; }
+    body { font-size: 10pt; line-height: 1.42; }
+    .about, .job li, .note, .card p, .edu-extra li { text-align: left; hyphens: manual; }
+    h2 { break-after: avoid; }
+    .note { font-size: 9pt; }
+    .edu-extra { margin: 2px 0 6px; }
+    .edu-extra li { font-size: 9.5pt; margin: 1px 0; }
+    .tag { font-size: 7pt; padding: 2px 6px; margin-top: 3px; }
+    .page { padding: 0; max-width: none; }
+    .card-plain { background: none; border: 0; box-shadow: none; border-radius: 0; }
+    main { margin-top: 0; }
+    .row { display: block; }
+    main section, main section#experience, main section#projects { margin-top: 14px; }
+    .name { font-size: 24pt; }
+    .theme-toggle, .stats, .status, .links svg, .links a.dl, .links .copy, .skip, .sec-title { display: none; }
+    .links { margin: 8px 0 12px; }
+    .links a, .links a.primary { border: 0; padding: 0 10px 0 0; min-height: 0; background: none; box-shadow: none; color: var(--ink); font-size: 9.5pt; }
     .links a[data-url]::after { content: " · " attr(data-url); color: var(--muted); }
-    main section { margin-bottom: 18px; }
-    h2 { margin-bottom: 10px; }
-    .about { font-size: 10.5pt; max-width: none; }
-    .job { padding: 10px 0; break-inside: avoid; }
-    .card { break-inside: avoid; padding: 12px 14px; }
-    .card a::after { content: " (" attr(href) ")"; font-size: 8pt; color: var(--muted); word-break: break-all; }
+    h2 { margin-bottom: 8px; font-size: 9pt; }
+    .about { font-size: 10pt; }
+    .skill-row dt, .skill-row dd { font-size: 9.5pt; } .skill-row { padding: 4px 0; }
+    .job { padding: 8px 0; grid-template-columns: 150px 1fr; }
+    .job ul, .note { max-width: none; }
+    .job .side { position: static; }
+    .when { font-size: 8.5pt; }
+    .company { font-size: 11pt; }
+    .rtitle { font-size: 10pt; break-after: avoid; }
+    .pos { break-inside: avoid; }
+    .job li { font-size: inherit; margin: 2px 0; }
+    .projects { grid-template-columns: 1fr 1fr; }
+    .card { break-inside: avoid; padding: 10px 12px; }
+    .card h3 { font-size: 10.5pt; }
+    .card p { font-size: 9.5pt; }
+    .card a::before { display: none; }
+    .card a::after { content: " (" attr(href) ")"; font-size: 7.5pt; color: var(--muted); word-break: break-all; }
+    .simple { grid-template-columns: 150px 1fr; padding: 6px 0; }
+    .simple div p { font-size: inherit; }
+    .exp-note { margin: 0 0 6px; font-size: 9pt; }
+    footer.foot { margin-top: 14px; padding-top: 6px; }
+    footer.foot p { font-size: 8pt; }
     a { text-decoration: none; }
   }
 </style>
 </head>
 <body>
-<div class="wrap">
+<a class="skip" href="#main">Skip to content</a>
 
-  <aside>
-    <h1 class="name">Avinash N</h1>
-    <p class="role">AI Evaluation &amp; Quality Specialist</p>
-    <p class="loc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Coimbatore, India · Open to remote roles &amp; willing to relocate</p>
+<div class="page">
+  <header>
+    <div class="top">
+      <div>
+        <h1 class="name">Avinash N</h1>
+        <p class="role">AI Evaluation &amp; Quality Specialist</p>
+        <p class="loc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Coimbatore, India · Remote or relocation</p>
+        <p class="status"><span class="live" aria-hidden="true"></span><span><b>Open to new roles</b> · Currently AI Evaluation Reviewer at Mercor</span></p>
+      </div>
+      <div class="top-side">
+        <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Dark theme">
+          <span class="knob" aria-hidden="true">
+            <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+            <svg class="moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          </span>
+        </button>
+      </div>
+    </div>
 
     <div class="links">
-      <a class="primary" href="mailto:avinashxwork@gmail.com" data-url="avinashxwork@gmail.com">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.2 7H4v.6l8 5.4 8-5.4V7h-.2z"/></svg>Email me</a>
-      <a href="https://www.linkedin.com/in/avinashxwork/" data-url="linkedin.com/in/avinashxwork" target="_blank" rel="noopener">
+      <span class="split">
+        <a class="primary" href="mailto:avinashxwork@gmail.com" data-url="avinashxwork@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.2 7H4v.6l8 5.4 8-5.4V7h-.2z"/></svg>Email me</a><button class="copy" type="button" data-email="avinashxwork@gmail.com" aria-label="Copy email address"><svg class="ic-copy" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h11a2 2 0 0 1 2 2v11h-2V5H8zM5 7h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2zm0 2v10h10V9z"/></svg><svg class="ic-ok" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7z"/></svg><span class="tip" aria-live="polite">Copy email</span></button>
+      </span>
+      <a class="dl card-plain" href="media/Avinash-N-Resume.pdf" download>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v9.17l3.59-3.58L18 10l-6 6-6-6 1.41-1.41L11 12.17zM5 18h14v2H5z"/></svg>Résumé (PDF)</a>
+      <a class="card-plain" href="https://www.linkedin.com/in/avinashxwork/" data-url="linkedin.com/in/avinashxwork" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.54h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.02c0-1.2-.02-2.74-1.67-2.74-1.67 0-1.93 1.3-1.93 2.65V21h-4z"/></svg>LinkedIn</a>
-      <a href="https://github.com/avinashxwork" data-url="github.com/avinashxwork" target="_blank" rel="noopener">
+      <a class="card-plain" href="https://github.com/avinashxwork" data-url="github.com/avinashxwork" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
-      <a href="https://medium.com/@avinashxwork" data-url="medium.com/@avinashxwork" target="_blank" rel="noopener">
+      <a class="card-plain" href="https://medium.com/@avinashxwork" data-url="medium.com/@avinashxwork" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 12a6.75 6.75 0 1 1-13.5 0 6.75 6.75 0 0 1 13.5 0zm7.4 0c0 3.54-1.51 6.42-3.38 6.42S14.14 15.54 14.14 12s1.51-6.42 3.38-6.42S20.9 8.46 20.9 12zM24 12c0 3.17-.53 5.75-1.19 5.75s-1.19-2.58-1.19-5.75.53-5.75 1.19-5.75S24 8.83 24 12z"/></svg>Blog</a>
     </div>
 
     <div class="stats">
-      <div class="stat wide"><b>34% → 95%</b><span>Team QC pass rate in 4 months, against an 85% client benchmark</span></div>
+      <div class="stat wide"><b>34% → 95%+</b>
+        <div class="meter" role="img" aria-label="QC pass rate rose from 34% to 95%+, past the 85% target"><span class="fill"></span><span class="tick start"></span><span class="tick goal"></span></div>
+        <span>Team QC pass rate in 4 months, against an 85% client benchmark</span></div>
       <div class="stat"><b>15</b><span>Evaluators led</span></div>
       <div class="stat"><b>100+</b><span>Tasks QC-reviewed each week</span></div>
       <div class="stat"><b>~3 hrs</b><span>Saved weekly via Zapier + Slack QC automation</span></div>
       <div class="stat"><b>10+</b><span>Language teams onboarded</span></div>
     </div>
+  </header>
 
-    <nav class="toc" aria-label="Sections">
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#education">Education &amp; Certifications</a>
-      <a href="#leadership">Positions of Responsibility</a>
-    </nav>
-  </aside>
+  <main id="main">
 
-  <main>
-
+    <div class="row">
     <section id="about">
       <h2>About</h2>
-      <p class="about">AI evaluation and quality specialist with 2.5+ years in LLM post-training (RLHF, SFT, red teaming) across text, code, image, audio, and design tasks in Tamil and English. Led a 15-member team from 34% to 95%+ quality through calibration, guideline refinement, and structured coaching. Built QC workflow automation and designed adversarial prompts that exposed model failures.</p>
+      <p class="sec-title">Evaluating LLMs in Tamil and English</p>
+      <p class="about">AI evaluation and quality specialist with 2.5+ years producing human data for LLM post-training (RLHF, SFT, red teaming, preference ranking) in Tamil and English, across text, code, image, audio, and design tasks. Leads a 15-member evaluation team, builds QC workflow automation, and designs adversarial prompts that expose model failures.</p>
     </section>
 
     <section id="skills">
       <h2>Skills</h2>
-      <div class="skills">
-        <div class="skill-row"><h3>AI Evaluation</h3><div class="chips"><span>RLHF</span><span>SFT</span><span>Red teaming</span><span>Adversarial prompting</span><span>Rubric-based grading</span><span>QC auditing</span><span>Citation &amp; factuality review</span><span>Code evaluation</span><span>Multimodal evaluation (image, video, audio)</span></div></div>
-        <div class="skill-row"><h3>Quality &amp; Leadership</h3><div class="chips"><span>Calibration</span><span>Guideline development</span><span>Error analysis</span><span>Performance coaching</span><span>Quality reporting</span><span>Onboarding</span><span>Workflow automation</span></div></div>
-        <div class="skill-row"><h3>Programming</h3><div class="chips"><span>T-SQL</span><span>Python</span></div></div>
-        <div class="skill-row"><h3>Tools</h3><div class="chips"><span>Zapier</span><span>Google Sheets</span><span>Slack</span><span>Power BI</span><span>Excel</span></div></div>
-        <div class="skill-row"><h3>Languages</h3><div class="chips"><span>Tamil (native &amp; Romanized script)</span><span>English</span></div></div>
-      </div>
+      <p class="sec-title">Evaluation first, backed by data and automation</p>
+      <dl class="skills">
+        <div class="skill-row"><dt>Evaluation</dt><dd>LLM evaluation · RLHF &amp; SFT · Preference ranking · Red teaming &amp; adversarial prompting · Rubric-based grading · Factuality &amp; citation review · Code &amp; multimodal evaluation</dd></div>
+        <div class="skill-row"><dt>Quality</dt><dd>Annotation QA · Calibration · Guideline development · Error analysis · Team coaching</dd></div>
+        <div class="skill-row"><dt>Tools &amp; code</dt><dd>Python · SQL · Zapier · Power BI · Excel &amp; Google Sheets</dd></div>
+        <div class="skill-row"><dt>Languages</dt><dd>Tamil (native &amp; Romanized script) · English</dd></div>
+      </dl>
     </section>
+    </div>
 
     <section id="experience">
       <h2>Experience</h2>
+      <p class="sec-title">2.5+ years inside LLM post-training pipelines</p>
+      <p class="exp-note">Current roles are concurrent contract engagements.</p>
 
       <div class="job">
-        <div class="when">May '26 – <span class="now">Present</span></div>
+        <div class="side">
+          <h3 class="company">Mercor</h3><span class="tag">Contract</span>
+          <div class="when">Feb '26 – <span class="now">Present</span></div>
+        </div>
         <div>
-          <h3>AI Research &amp; Training Specialist <span class="co">· Prolific</span></h3>
-          <ul>
-            <li>Evaluate Tamil AI-generated speech for naturalness, prosody, emotional expression, and intelligibility against task rubrics.</li>
-            <li>Flag intonation that sounds unnatural or culturally mismatched for the Indian context of each conversation, with short written justifications.</li>
-            <li>Compare AI-generated designs (slides, posters, advertisements) side by side and select the stronger one on readability, text density, information hierarchy, and professionalism, with written rationales for preference training.</li>
-            <li>Verify before/after design edits to decide which output satisfied the edit request without unrequested changes.</li>
-          </ul>
+          <div class="roles multi">
+            <div class="pos current">
+              <h4 class="rtitle">AI Evaluation Reviewer <span class="rwhen">Oct '26 – <span class="now">Present</span></span></h4>
+              <p class="note">Weekly post-training pipeline for a leading AI lab's Tamil and English LLM data (adversarial prompting, RLHF evaluation, SFT).</p>
+              <ul>
+                <li>Catch errors missed in earlier review before client delivery, as the expert auditor selected for the final check on a 20% sample of each batch.</li>
+                <li>Finalize about 7 complex QC tasks a day, correcting the work of 3 annotators per task and giving each one targeted feedback.</li>
+                <li>Stop recurring failure types with source-backed feedback on text and image errors in accuracy, reasoning, instruction following, safety, and script compliance.</li>
+                <li>Keep flawed examples out of preference training data by rejecting response pairs where neither response meets the quality bar.</li>
+              </ul>
+            </div>
+            <div class="pos">
+              <h4 class="rtitle">AI Evaluator <span class="rwhen">Feb '26 – Oct '26</span></h4>
+              <ul>
+                <li>Supplied failure cases for RLHF and SFT as Curator, designing adversarial multi-turn and image-based prompts under strict domain and script rules (native vs. Romanized Tamil).</li>
+                <li>Documented jailbreaks, prompt injections, and bias exploits as reproducible attack cases while red-teaming conversational AI models.</li>
+                <li>Wrote prompts, reference answers, and golden examples for everyday questions with verifiable correct answers.</li>
+                <li>Fact-checked, graded, and edited Tamil and English output (translation, summarization, dialogue, grammar correction), flagging answers that were confidently wrong, self-contradictory, padded, or off-question.</li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
 
       <div class="job">
-        <div class="when">Oct '26 – <span class="now">Present</span></div>
+        <div class="side">
+          <h3 class="company">Prolific</h3><span class="tag">Contract</span>
+          <div class="when">May '26 – <span class="now">Present</span></div>
+        </div>
         <div>
-          <h3>AI Evaluation Reviewer <span class="co">· Mercor</span></h3>
-          <p class="note">Weekly post-training pipeline for a leading AI lab's Tamil and English LLM data (adversarial prompting, RLHF evaluation, SFT).</p>
-          <ul>
-            <li>Review, correct, and finalize the work of 3 annotators per task at about 7 complex QC tasks per day, with targeted feedback to each annotator.</li>
-            <li>Selected as expert auditor for the final check on a 20% sample of each batch, catching errors missed in earlier review before client delivery.</li>
-            <li>Helped prevent early model failures from recurring by diagnosing text and image errors in accuracy, reasoning, instruction following, safety, and script compliance, with source-backed feedback.</li>
-            <li>Kept flawed examples out of preference training data by rejecting response pairs where neither response met the quality bar.</li>
-          </ul>
+          <div class="roles">
+            <div class="pos">
+              <h4 class="rtitle">AI Research &amp; Training Specialist</h4>
+              <ul>
+                <li>Evaluate Tamil AI-generated speech for naturalness, prosody, emotional expression, and intelligibility against task rubrics.</li>
+                <li>Flag intonation that sounds unnatural or culturally mismatched for the Indian context of each conversation, with short written justifications.</li>
+                <li>Write preference-training rationales comparing AI-generated designs (slides, posters, ads) on readability, text density, information hierarchy, and professionalism.</li>
+                <li>Verify before/after design edits to decide which output satisfied the edit request without unrequested changes.</li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
 
       <div class="job">
-        <div class="when">Feb '26 – Oct '26</div>
+        <div class="side">
+          <h3 class="company">Invisible Technologies</h3><span class="tag">Contract</span>
+          <div class="when">Apr '24 – <span class="now">Present</span></div>
+        </div>
         <div>
-          <h3>AI Evaluator <span class="co">· Mercor</span></h3>
-          <ul>
-            <li>As Curator, designed adversarial multi-turn and image-based prompts under strict domain and script rules (native vs. Romanized Tamil), supplying failure cases for RLHF and SFT.</li>
-            <li>Red-teamed conversational AI models, documenting jailbreaks, prompt injections, and bias exploits as reproducible attack cases.</li>
-            <li>Wrote prompts, reference answers, and golden examples for everyday questions with verifiable correct answers.</li>
-            <li>Fact-checked and graded Tamil and English output on reasoning, instruction following, and completeness, flagging answers that were confidently wrong, self-contradictory, padded, or off-question.</li>
-            <li>Evaluated and edited LLM-generated Tamil text (translation, summarization, dialogue, grammar correction) and annotated grammatical, syntactic, and semantic features.</li>
-          </ul>
+          <div class="roles multi">
+            <div class="pos current">
+              <h4 class="rtitle">Quality Analyst – Citation &amp; Factuality | Tamil Team Lead <span class="rwhen">Mar '25 – <span class="now">Present</span></span></h4>
+              <ul>
+                <li>Lifted a 15-member Tamil team above the client's quality benchmark while cutting handling time, through weekly calibration, targeted coaching, and guideline fixes escalated to the client; onboarded new members across 10+ language teams.</li>
+                <li>Review 100+ tasks weekly for rating accuracy, source quality, and evidence alignment, flagging hallucinations and unsupported claims in Tamil and English LLM responses.</li>
+                <li>Saved about 3 hours of manual work a week with a Zapier + Google Sheets + Slack bot that routes reviewer feedback straight to curators.</li>
+                <li>Produced reproducible error traces by stress-testing advanced models on Tamil grammar (conjugation, declension, dialects, idioms, formal vs. informal speech).</li>
+              </ul>
+            </div>
+            <div class="pos">
+              <h4 class="rtitle">Advanced AI Trainer <span class="rwhen">Apr '24 – Mar '25</span></h4>
+              <p class="sub">Coding</p>
+              <ul>
+                <li>Evaluated model-generated Python for correctness, constraint satisfaction, edge cases, and test pass rate, classifying errors by type and severity.</li>
+                <li>Documented failure modes and multi-step reasoning errors across pandas/NumPy analysis, SQL queries, Power BI design, and secure coding.</li>
+              </ul>
+              <p class="sub">Multimodal</p>
+              <ul>
+                <li>Scored AI-generated images against reference images for visual consistency, facial preservation, style accuracy, artifacts, and prompt coherence, with written rationales.</li>
+                <li>Annotated short-form videos with on-screen captions and time-aligned user-action labels to improve temporal understanding.</li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
 
       <div class="job">
-        <div class="when">Mar '25 – <span class="now">Present</span></div>
-        <div>
-          <h3>Quality Analyst – Citation &amp; Factuality | Tamil Team Lead <span class="co">· Invisible Technologies</span></h3>
-          <ul>
-            <li>Lead a 15-member Tamil team evaluating the accuracy and factual correctness of LLM responses in Tamil and English.</li>
-            <li>Built an automated QC feedback workflow with Zapier, Google Sheets, and a Slack bot that sends reviewer feedback directly to curators, cutting turnaround from 20 to 7 tasks and saving about 3 hours per week.</li>
-            <li>Raised team quality rate from 34% to over 95% within four months, exceeding the client's 85% QC pass-rate benchmark while reducing Average Handling Time.</li>
-            <li>Ran weekly and monthly calibration (knowledge checks) and team syncs to resolve trainer doubts and keep ratings consistent.</li>
-            <li>Identified ambiguities in guidelines, escalated them to leads, and obtained clarifications from the client; analyzed common errors across the team and worked with other QAs to update the guidelines.</li>
-            <li>Managed underperformance: for trainers below 80% quality, ran a feedback loop and assigned three second-chance tasks, and offboarded those who did not improve.</li>
-            <li>Documented each trainer's strengths and weaknesses; sent personalized improvement messages privately and a general team report so everyone stayed aligned. Reported team performance to leads and managers.</li>
-            <li>Conducted weekly QC reviews of 100+ tasks, assessing rating accuracy, search query formulation, source quality, justification strength, and evidence alignment.</li>
-            <li>Onboarded new team members across 10+ language teams.</li>
-            <li>Evaluated citation relevance, necessity, and alignment with model responses; identified hallucinations and unsupported claims.</li>
-            <li>Challenged advanced models on Tamil grammar (conjugation, declension, dialects, idioms, formal vs. informal speech), capturing reproducible error traces and suggesting improvements to evaluation metrics.</li>
-          </ul>
+        <div class="side">
+          <h3 class="company">Intellipaat</h3><span class="tag">Internship</span>
+          <div class="when">Oct '23 – Mar '24</div>
         </div>
-      </div>
-
-      <div class="job">
-        <div class="when">Apr '24 – Mar '25</div>
         <div>
-          <h3>Advanced AI Trainer <span class="co">· Invisible Technologies</span></h3>
-          <h4>Coding</h4>
-          <ul>
-            <li>Evaluated model-generated Python code for functional correctness, logical validity, constraint satisfaction, edge case handling, test case pass rate, readability, and exception handling.</li>
-            <li>Classified code errors by type and severity, including compilation/runtime failures, instruction-following gaps, and expected vs. actual output mismatches.</li>
-            <li>Tested models on pandas/NumPy analysis, SQL queries, Power BI design, and secure coding, documenting failure modes and multi-step reasoning errors.</li>
-          </ul>
-          <h4>Multimodal</h4>
-          <ul>
-            <li>Evaluated AI-generated images against user reference images for visual consistency, facial preservation, style accuracy, artifact detection, and prompt coherence, with scoring rationales to support model improvement.</li>
-            <li>Annotated short-form videos by captioning on-screen text and labeling user actions with precise time-frame alignment to improve temporal understanding.</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="job">
-        <div class="when">Oct '23 – Mar '24</div>
-        <div>
-          <h3>Data Analyst – Intern <span class="co">· Intellipaat</span></h3>
-          <ul>
-            <li>Cleaned, validated, and merged raw data from learning management, CRM, and payment/subscription systems.</li>
-            <li>Analyzed learner behavior (drop-off rates, completion percentages, time spent per module) across courses, lectures, and quizzes.</li>
-            <li>Built reports and dashboards in Power BI and Excel to help operations and leadership track KPIs.</li>
-            <li>Ran SQL queries to answer ad-hoc questions from product, sales, and content teams.</li>
-          </ul>
+          <div class="roles">
+            <div class="pos">
+              <h4 class="rtitle">Data Analyst</h4>
+              <ul>
+                <li>Built Power BI and Excel dashboards that let operations and leadership track learner KPIs.</li>
+                <li>Analyzed learner behavior (drop-off rates, completion percentages, time spent per module) across courses, lectures, and quizzes.</li>
+                <li>Cleaned, validated, and merged raw data from learning management, CRM, and payment systems, and ran SQL queries for product, sales, and content teams.</li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
     <section id="projects">
-      <h2>Projects</h2>
+      <h2>Case Studies &amp; Projects</h2>
+      <p class="sec-title">Turnarounds, automation, and the ML work behind them</p>
       <div class="projects">
-        <div class="card">
+        <div class="card card-plain">
+          <p class="kind">Case study · Team quality</p>
+          <h3>Turning around a Tamil evaluation team</h3>
+          <p class="metric">34% → 95%+ QC pass rate · 15 evaluators · 4 months</p>
+          <p>The team was well below the client's 85% QC benchmark. I ran weekly and monthly calibration with knowledge checks, analyzed recurring errors and worked with other QAs to tighten the guidelines, and gave each evaluator private, specific feedback. Evaluators below 80% got a structured second chance. The team passed the benchmark while handling time went down.</p>
+        </div>
+        <div class="card card-plain">
+          <p class="kind">Case study · Automation</p>
+          <h3>QC feedback bot</h3>
+          <p class="metric">~3 hrs saved per week · Zapier + Google Sheets + Slack</p>
+          <p>Reviewer feedback was being passed to curators by hand. I built a workflow that picks up each QC verdict from Google Sheets and sends it straight to the right curator in Slack, so feedback arrives sooner and reviewers spend their time reviewing.</p>
+        </div>
+        <div class="card card-plain">
+          <p class="kind">ML project</p>
           <h3>Credit Card Churn Prediction</h3>
           <p class="metric">95% recall · 14 models · XGBoost</p>
           <p>Identified at-risk credit card customers by building and tuning 14 ML models on 10K+ customer records. Uncovered the top churn drivers, such as low transaction count and revolving balance, through feature importance analysis, and turned them into retention strategies.</p>
-          <a href="https://github.com/avinashndatascientist/Projects/tree/main/Bank%20Customer%20Churn" target="_blank" rel="noopener">View on GitHub →</a>
+          <a href="https://github.com/avinashxwork/Projects/tree/main/Bank%20Customer%20Churn" target="_blank" rel="noopener">View on GitHub →</a>
         </div>
-        <div class="card">
+        <div class="card card-plain">
+          <p class="kind">ML project</p>
           <h3>Fraud Transaction Detection</h3>
-          <p class="metric">99.9% accuracy · 1.00 recall · LightGBM</p>
-          <p>Detected fraudulent transactions by training and comparing 9 classifiers. Improved detection of rare fraud cases by balancing the dataset with oversampling and validating models with Stratified K-Fold cross-validation.</p>
-          <a href="https://github.com/avinashndatascientist/Projects/tree/main/Fraud%20Transaction%20Prediction" target="_blank" rel="noopener">View on GitHub →</a>
+          <p class="metric">9 classifiers · LightGBM · Stratified K-Fold</p>
+          <p>Detected fraudulent transactions by training and comparing 9 classifiers on a highly imbalanced dataset. Improved detection of rare fraud cases with oversampling, and validated models with Stratified K-Fold cross-validation.</p>
+          <a href="https://github.com/avinashxwork/Projects/tree/main/Fraud%20Transaction%20Prediction" target="_blank" rel="noopener">View on GitHub →</a>
         </div>
       </div>
     </section>
 
     <section id="education">
       <h2>Education &amp; Certifications</h2>
+      <p class="sec-title">Commerce and computing, then data science and LLMs</p>
       <div class="simple">
-        <div class="when">May '23</div>
-        <div><p><strong>Bachelor of Commerce with Computer Applications</strong><br><span class="muted">PSG College of Arts &amp; Science</span></p></div>
+        <div class="when">2023</div>
+        <div><p><strong>Bachelor of Commerce with Computer Applications</strong><br><span class="muted">PSG College of Arts &amp; Science</span></p>
+          <ul class="edu-extra">
+            <li><strong>Chairperson, Young Indians</strong> (2020–23): led youth-leadership initiatives in innovation, entrepreneurship, and climate change.</li>
+            <li><strong>Event Organizer</strong>: organized inter- and intra-college events with cross-functional student teams.</li>
+          </ul></div>
         <div class="when">2024</div>
         <div><p><strong>Advanced Certification in Data Science &amp; AI</strong><br><span class="muted">IIT Madras, Intellipaat</span></p></div>
         <div class="when">2024</div>
@@ -379,18 +591,66 @@
       </div>
     </section>
 
-    <section id="leadership">
-      <h2>Positions of Responsibility</h2>
-      <div class="simple">
-        <div class="when">2020 – 23</div>
-        <div><p><strong>Chairperson</strong> <span class="muted">· Young Indians</span><br>Led strategic initiatives to empower youth leadership and promote thought leadership. Managed diverse verticals, including Innovation, Entrepreneurship, and Climate Change, fostering collaboration and a positive team culture.</p></div>
-        <div class="when">2020 – 23</div>
-        <div><p><strong>Event Organizer</strong> <span class="muted">· PSG CAS</span><br>Organized inter- and intra-college events, demonstrating effective communication and quick decision-making skills. Collaborated with teams to enhance participant experiences and ensure event execution success.</p></div>
-      </div>
-    </section>
-
-    <footer><a href="mailto:avinashxwork@gmail.com">avinashxwork@gmail.com</a> · References available on request · Last updated Dec 2026</footer>
+    <footer class="foot">
+      <p><a href="mailto:avinashxwork@gmail.com">avinashxwork@gmail.com</a> · References available on request · Last updated Dec 2026</p>
+    </footer>
   </main>
 </div>
+
+<script>
+  /* Theme toggle with a soft cross-fade */
+  (function () {
+    var root = document.documentElement;
+    var btn = document.querySelector('.theme-toggle');
+    var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function sync() { btn.setAttribute('aria-pressed', root.getAttribute('data-theme') === 'dark' ? 'true' : 'false'); }
+    function apply(dark) {
+      if (dark) root.setAttribute('data-theme', 'dark'); else root.removeAttribute('data-theme');
+      try { localStorage.setItem('theme', dark ? 'dark' : 'light'); } catch (e) {}
+      sync();
+    }
+    sync();
+    /* while the visitor hasn't chosen, keep following the device's theme */
+    if (window.matchMedia) {
+      var mq = matchMedia('(prefers-color-scheme: dark)');
+      var onSys = function (e) {
+        var saved = null;
+        try { saved = localStorage.getItem('theme'); } catch (err) {}
+        if (saved) return;
+        if (e.matches) root.setAttribute('data-theme', 'dark'); else root.removeAttribute('data-theme');
+        sync();
+      };
+      if (mq.addEventListener) mq.addEventListener('change', onSys); else if (mq.addListener) mq.addListener(onSys);
+    }
+    btn.addEventListener('click', function () {
+      var dark = root.getAttribute('data-theme') !== 'dark';
+      if (reduce) { apply(dark); return; }
+      if (document.startViewTransition) { document.startViewTransition(function () { apply(dark); }); return; }
+      root.classList.add('theme-anim');
+      apply(dark);
+      setTimeout(function () { root.classList.remove('theme-anim'); }, 350);
+    });
+  })();
+
+  /* Copy email button: works for people without a mail app set up */
+  (function () {
+    document.querySelectorAll('.copy[data-email]').forEach(function (b) {
+      var tip = b.querySelector('.tip'), timer;
+      function done(ok) {
+        tip.textContent = ok ? 'Copied' : b.getAttribute('data-email');
+        b.classList.toggle('done', ok);
+        b.classList.add('show');
+        clearTimeout(timer);
+        timer = setTimeout(function () { b.classList.remove('show', 'done'); tip.textContent = 'Copy email'; }, ok ? 1800 : 5000);
+      }
+      b.addEventListener('click', function () {
+        var email = b.getAttribute('data-email');
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).then(function () { done(true); }, function () { done(false); });
+        } else { done(false); }
+      });
+    });
+  })();
+</script>
 </body>
 </html>
