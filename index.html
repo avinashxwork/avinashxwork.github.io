@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avinash N | AI Evaluation & Quality Specialist</title>
+<meta name="description" content="Avinash N: AI evaluation and quality specialist with 2.5+ years in LLM post-training (RLHF, SFT, red teaming) in Tamil and English.">
+<meta property="og:title" content="Avinash N | AI Evaluation & Quality Specialist">
+<meta property="og:description" content="LLM post-training (RLHF, SFT, red teaming) in Tamil and English. Led a 15-member team from 34% to 95%+ QC quality in four months.">
+<meta property="og:url" content="https://avinashxwork.github.io/">
+<meta property="og:type" content="profile">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/x-icon" href="media/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #faf8f4;
+    --panel: #ffffff;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --faint: #9a958b;
+    --line: #e7e2d8;
+    --accent: #c8501f;
+    --accent-soft: #fbeee6;
+    --serif: "Fraunces", Georgia, serif;
+    --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 15.5px/1.6 var(--sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; text-decoration-color: var(--line); text-underline-offset: 3px; }
+  a:hover { color: var(--accent); text-decoration-color: var(--accent); }
+
+  .wrap {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 64px 32px 80px;
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 64px;
+  }
+
+  /* ---------- sidebar ---------- */
+  aside { position: sticky; top: 48px; align-self: start; }
+  .name {
+    font: 600 44px/1.05 var(--serif);
+    letter-spacing: -0.02em;
+    margin: 0 0 10px;
+  }
+  .role { color: var(--accent); font-weight: 500; margin: 0 0 8px; }
+  .loc { display: flex; gap: 6px; align-items: flex-start; color: var(--muted); font-size: 13.5px; line-height: 1.45; margin: 0 0 22px; }
+  .loc svg { width: 14px; height: 14px; fill: currentColor; flex: none; margin-top: 2px; }
+  .links { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+  .links a {
+    display: inline-flex; align-items: center; gap: 6px;
+    font: 500 13px/1 var(--sans);
+    padding: 8px 12px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--panel);
+    text-decoration: none;
+  }
+  .links a:hover { border-color: var(--accent); }
+  .links a.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .links a.primary:hover { background: #a8421a; color: #fff; }
+  .links svg { width: 14px; height: 14px; fill: currentColor; }
+
+  .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 28px; }
+  .stat { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+  .stat b { display: block; font: 600 24px/1.1 var(--serif); color: var(--accent); }
+  .stat.wide { grid-column: 1 / -1; background: var(--accent-soft); border-color: #f1d3c2; }
+  .stat.wide b { font-size: 32px; }
+  .stat span { font-size: 12.5px; color: var(--muted); line-height: 1.35; display: block; margin-top: 4px; }
+
+  nav.toc { border-top: 1px solid var(--line); padding-top: 18px; }
+  nav.toc a {
+    display: block; padding: 4px 0;
+    font: 400 13px/1.4 var(--mono);
+    color: var(--muted); text-decoration: none;
+  }
+  nav.toc a:hover { color: var(--accent); }
+
+  /* ---------- main ---------- */
+  main section { margin-bottom: 56px; scroll-margin-top: 32px; }
+  h2 {
+    font: 500 12px/1 var(--mono);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--faint);
+    margin: 0 0 20px;
+    display: flex; align-items: center; gap: 12px;
+  }
+  h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  .about { font-size: 18px; line-height: 1.65; margin: 0; max-width: 62ch; }
+
+  .skills { display: grid; gap: 16px; }
+  .skill-row { display: grid; grid-template-columns: 170px 1fr; gap: 16px; align-items: start; }
+  .skill-row h3 { font: 600 14px/1.9 var(--sans); margin: 0; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chips span {
+    font-size: 13px; line-height: 1;
+    padding: 7px 10px;
+    border-radius: 6px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+  }
+
+  .job {
+    display: grid; grid-template-columns: 130px 1fr; gap: 24px;
+    padding: 22px 0;
+    border-top: 1px solid var(--line);
+  }
+  .job:first-of-type { border-top: 0; padding-top: 0; }
+  .when { font: 400 12.5px/1.9 var(--mono); color: var(--faint); white-space: nowrap; }
+  .when .now { color: var(--accent); }
+  .job h3 { margin: 0; font: 600 17px/1.4 var(--sans); }
+  .job .co { color: var(--muted); font-weight: 400; }
+  .job .note { margin: 6px 0 0; color: var(--muted); font-size: 14px; font-style: italic; }
+  .job h4 {
+    margin: 16px 0 0;
+    font: 500 11.5px/1 var(--mono); letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--accent);
+  }
+  .job ul { margin: 10px 0 0; padding: 0; list-style: none; }
+  .job li { position: relative; padding-left: 18px; margin: 7px 0; }
+  .job li::before {
+    content: ""; position: absolute; left: 2px; top: 0.72em;
+    width: 6px; height: 6px; border-radius: 50%; background: var(--line);
+  }
+
+  .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .card {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 14px;
+    padding: 20px 22px; display: flex; flex-direction: column;
+  }
+  .card h3 { margin: 0 0 4px; font: 600 16.5px/1.35 var(--sans); }
+  .card .metric { font: 500 12.5px/1.4 var(--mono); color: var(--accent); margin: 0 0 10px; }
+  .card p { margin: 0 0 14px; font-size: 14.5px; color: #3a3834; }
+  .card a { margin-top: auto; font: 500 13px/1 var(--sans); }
+
+  .simple { display: grid; grid-template-columns: 130px 1fr; gap: 6px 24px; }
+  .simple .when { padding-top: 1px; }
+  .simple div p { margin: 0 0 14px; }
+  .simple div p:last-child { margin-bottom: 0; }
+  .simple .muted { color: var(--muted); }
+
+  footer { color: var(--faint); font: 400 12.5px/1.6 var(--mono); border-top: 1px solid var(--line); padding-top: 18px; }
+
+  /* ---------- tablet & phone ---------- */
+  @media (max-width: 900px) {
+    .wrap { grid-template-columns: 1fr; gap: 40px; padding: 40px 22px 64px; }
+    aside { position: static; }
+    nav.toc { display: none; }
+    .stats { grid-template-columns: repeat(4, 1fr); }
+    .stat.wide { grid-column: 1 / -1; }
+  }
+  @media (max-width: 620px) {
+    body { font-size: 15px; }
+    .name { font-size: 36px; }
+    .stats { grid-template-columns: 1fr 1fr; }
+    .about { font-size: 16.5px; }
+    .skill-row { grid-template-columns: 1fr; gap: 8px; }
+    .job, .simple { grid-template-columns: 1fr; gap: 4px; }
+    .simple { gap: 0; }
+    .simple .when { margin-top: 10px; }
+    .simple .when:first-child { margin-top: 0; }
+    .projects { grid-template-columns: 1fr; }
+  }
+
+  /* ---------- print (browser Ctrl+P) ---------- */
+  @media print {
+    @page { margin: 14mm 14mm; }
+    body { background: #fff; font-size: 10.5pt; line-height: 1.45; }
+    .wrap { display: block; padding: 0; max-width: none; }
+    aside { position: static; }
+    .name { font-size: 26pt; margin-bottom: 4px; }
+    .role { margin-bottom: 8px; }
+    .links a, .links a.primary { border: 0; padding: 0 10px 0 0; background: none; color: var(--ink); }
+    .links svg, nav.toc, .stats { display: none; }
+    .links { margin-bottom: 14px; }
+    .links a[data-url]::after { content: " · " attr(data-url); color: var(--muted); }
+    main section { margin-bottom: 18px; }
+    h2 { margin-bottom: 10px; }
+    .about { font-size: 10.5pt; max-width: none; }
+    .job { padding: 10px 0; break-inside: avoid; }
+    .card { break-inside: avoid; padding: 12px 14px; }
+    .card a::after { content: " (" attr(href) ")"; font-size: 8pt; color: var(--muted); word-break: break-all; }
+    a { text-decoration: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <aside>
+    <h1 class="name">Avinash N</h1>
+    <p class="role">AI Evaluation &amp; Quality Specialist</p>
+    <p class="loc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Coimbatore, India · Open to remote roles &amp; willing to relocate</p>
+
+    <div class="links">
+      <a class="primary" href="mailto:avinashxwork@gmail.com" data-url="avinashxwork@gmail.com">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.2 7H4v.6l8 5.4 8-5.4V7h-.2z"/></svg>Email me</a>
+      <a href="https://www.linkedin.com/in/avinashxwork/" data-url="linkedin.com/in/avinashxwork" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.54h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.02c0-1.2-.02-2.74-1.67-2.74-1.67 0-1.93 1.3-1.93 2.65V21h-4z"/></svg>LinkedIn</a>
+      <a href="https://github.com/avinashxwork" data-url="github.com/avinashxwork" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
+      <a href="https://medium.com/@avinashxwork" data-url="medium.com/@avinashxwork" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 12a6.75 6.75 0 1 1-13.5 0 6.75 6.75 0 0 1 13.5 0zm7.4 0c0 3.54-1.51 6.42-3.38 6.42S14.14 15.54 14.14 12s1.51-6.42 3.38-6.42S20.9 8.46 20.9 12zM24 12c0 3.17-.53 5.75-1.19 5.75s-1.19-2.58-1.19-5.75.53-5.75 1.19-5.75S24 8.83 24 12z"/></svg>Blog</a>
+    </div>
+
+    <div class="stats">
+      <div class="stat wide"><b>34% → 95%</b><span>Team QC pass rate in 4 months, against an 85% client benchmark</span></div>
+      <div class="stat"><b>15</b><span>Evaluators led</span></div>
+      <div class="stat"><b>100+</b><span>Tasks QC-reviewed each week</span></div>
+      <div class="stat"><b>~3 hrs</b><span>Saved weekly via Zapier + Slack QC automation</span></div>
+      <div class="stat"><b>10+</b><span>Language teams onboarded</span></div>
+    </div>
+
+    <nav class="toc" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education &amp; Certifications</a>
+      <a href="#leadership">Positions of Responsibility</a>
+    </nav>
+  </aside>
+
+  <main>
+
+    <section id="about">
+      <h2>About</h2>
+      <p class="about">AI evaluation and quality specialist with 2.5+ years in LLM post-training (RLHF, SFT, red teaming) across text, code, image, audio, and design tasks in Tamil and English. Led a 15-member team from 34% to 95%+ quality through calibration, guideline refinement, and structured coaching. Built QC workflow automation and designed adversarial prompts that exposed model failures.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div class="skill-row"><h3>AI Evaluation</h3><div class="chips"><span>RLHF</span><span>SFT</span><span>Red teaming</span><span>Adversarial prompting</span><span>Rubric-based grading</span><span>QC auditing</span><span>Citation &amp; factuality review</span><span>Code evaluation</span><span>Multimodal evaluation (image, video, audio)</span></div></div>
+        <div class="skill-row"><h3>Quality &amp; Leadership</h3><div class="chips"><span>Calibration</span><span>Guideline development</span><span>Error analysis</span><span>Performance coaching</span><span>Quality reporting</span><span>Onboarding</span><span>Workflow automation</span></div></div>
+        <div class="skill-row"><h3>Programming</h3><div class="chips"><span>T-SQL</span><span>Python</span></div></div>
+        <div class="skill-row"><h3>Tools</h3><div class="chips"><span>Zapier</span><span>Google Sheets</span><span>Slack</span><span>Power BI</span><span>Excel</span></div></div>
+        <div class="skill-row"><h3>Languages</h3><div class="chips"><span>Tamil (native &amp; Romanized script)</span><span>English</span></div></div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <div class="job">
+        <div class="when">May '26 – <span class="now">Present</span></div>
+        <div>
+          <h3>AI Research &amp; Training Specialist <span class="co">· Prolific</span></h3>
+          <ul>
+            <li>Evaluate Tamil AI-generated speech for naturalness, prosody, emotional expression, and intelligibility against task rubrics.</li>
+            <li>Flag intonation that sounds unnatural or culturally mismatched for the Indian context of each conversation, with short written justifications.</li>
+            <li>Compare AI-generated designs (slides, posters, advertisements) side by side and select the stronger one on readability, text density, information hierarchy, and professionalism, with written rationales for preference training.</li>
+            <li>Verify before/after design edits to decide which output satisfied the edit request without unrequested changes.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="when">Oct '26 – <span class="now">Present</span></div>
+        <div>
+          <h3>AI Evaluation Reviewer <span class="co">· Mercor</span></h3>
+          <p class="note">Weekly post-training pipeline for a leading AI lab's Tamil and English LLM data (adversarial prompting, RLHF evaluation, SFT).</p>
+          <ul>
+            <li>Review, correct, and finalize the work of 3 annotators per task at about 7 complex QC tasks per day, with targeted feedback to each annotator.</li>
+            <li>Selected as expert auditor for the final check on a 20% sample of each batch, catching errors missed in earlier review before client delivery.</li>
+            <li>Helped prevent early model failures from recurring by diagnosing text and image errors in accuracy, reasoning, instruction following, safety, and script compliance, with source-backed feedback.</li>
+            <li>Kept flawed examples out of preference training data by rejecting response pairs where neither response met the quality bar.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="when">Feb '26 – Oct '26</div>
+        <div>
+          <h3>AI Evaluator <span class="co">· Mercor</span></h3>
+          <ul>
+            <li>As Curator, designed adversarial multi-turn and image-based prompts under strict domain and script rules (native vs. Romanized Tamil), supplying failure cases for RLHF and SFT.</li>
+            <li>Red-teamed conversational AI models, documenting jailbreaks, prompt injections, and bias exploits as reproducible attack cases.</li>
+            <li>Wrote prompts, reference answers, and golden examples for everyday questions with verifiable correct answers.</li>
+            <li>Fact-checked and graded Tamil and English output on reasoning, instruction following, and completeness, flagging answers that were confidently wrong, self-contradictory, padded, or off-question.</li>
+            <li>Evaluated and edited LLM-generated Tamil text (translation, summarization, dialogue, grammar correction) and annotated grammatical, syntactic, and semantic features.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="when">Mar '25 – <span class="now">Present</span></div>
+        <div>
+          <h3>Quality Analyst – Citation &amp; Factuality | Tamil Team Lead <span class="co">· Invisible Technologies</span></h3>
+          <ul>
+            <li>Lead a 15-member Tamil team evaluating the accuracy and factual correctness of LLM responses in Tamil and English.</li>
+            <li>Built an automated QC feedback workflow with Zapier, Google Sheets, and a Slack bot that sends reviewer feedback directly to curators, cutting turnaround from 20 to 7 tasks and saving about 3 hours per week.</li>
+            <li>Raised team quality rate from 34% to over 95% within four months, exceeding the client's 85% QC pass-rate benchmark while reducing Average Handling Time.</li>
+            <li>Ran weekly and monthly calibration (knowledge checks) and team syncs to resolve trainer doubts and keep ratings consistent.</li>
+            <li>Identified ambiguities in guidelines, escalated them to leads, and obtained clarifications from the client; analyzed common errors across the team and worked with other QAs to update the guidelines.</li>
+            <li>Managed underperformance: for trainers below 80% quality, ran a feedback loop and assigned three second-chance tasks, and offboarded those who did not improve.</li>
+            <li>Documented each trainer's strengths and weaknesses; sent personalized improvement messages privately and a general team report so everyone stayed aligned. Reported team performance to leads and managers.</li>
+            <li>Conducted weekly QC reviews of 100+ tasks, assessing rating accuracy, search query formulation, source quality, justification strength, and evidence alignment.</li>
+            <li>Onboarded new team members across 10+ language teams.</li>
+            <li>Evaluated citation relevance, necessity, and alignment with model responses; identified hallucinations and unsupported claims.</li>
+            <li>Challenged advanced models on Tamil grammar (conjugation, declension, dialects, idioms, formal vs. informal speech), capturing reproducible error traces and suggesting improvements to evaluation metrics.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="when">Apr '24 – Mar '25</div>
+        <div>
+          <h3>Advanced AI Trainer <span class="co">· Invisible Technologies</span></h3>
+          <h4>Coding</h4>
+          <ul>
+            <li>Evaluated model-generated Python code for functional correctness, logical validity, constraint satisfaction, edge case handling, test case pass rate, readability, and exception handling.</li>
+            <li>Classified code errors by type and severity, including compilation/runtime failures, instruction-following gaps, and expected vs. actual output mismatches.</li>
+            <li>Tested models on pandas/NumPy analysis, SQL queries, Power BI design, and secure coding, documenting failure modes and multi-step reasoning errors.</li>
+          </ul>
+          <h4>Multimodal</h4>
+          <ul>
+            <li>Evaluated AI-generated images against user reference images for visual consistency, facial preservation, style accuracy, artifact detection, and prompt coherence, with scoring rationales to support model improvement.</li>
+            <li>Annotated short-form videos by captioning on-screen text and labeling user actions with precise time-frame alignment to improve temporal understanding.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="when">Oct '23 – Mar '24</div>
+        <div>
+          <h3>Data Analyst – Intern <span class="co">· Intellipaat</span></h3>
+          <ul>
+            <li>Cleaned, validated, and merged raw data from learning management, CRM, and payment/subscription systems.</li>
+            <li>Analyzed learner behavior (drop-off rates, completion percentages, time spent per module) across courses, lectures, and quizzes.</li>
+            <li>Built reports and dashboards in Power BI and Excel to help operations and leadership track KPIs.</li>
+            <li>Ran SQL queries to answer ad-hoc questions from product, sales, and content teams.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="card">
+          <h3>Credit Card Churn Prediction</h3>
+          <p class="metric">95% recall · 14 models · XGBoost</p>
+          <p>Identified at-risk credit card customers by building and tuning 14 ML models on 10K+ customer records. Uncovered the top churn drivers, such as low transaction count and revolving balance, through feature importance analysis, and turned them into retention strategies.</p>
+          <a href="https://github.com/avinashndatascientist/Projects/tree/main/Bank%20Customer%20Churn" target="_blank" rel="noopener">View on GitHub →</a>
+        </div>
+        <div class="card">
+          <h3>Fraud Transaction Detection</h3>
+          <p class="metric">99.9% accuracy · 1.00 recall · LightGBM</p>
+          <p>Detected fraudulent transactions by training and comparing 9 classifiers. Improved detection of rare fraud cases by balancing the dataset with oversampling and validating models with Stratified K-Fold cross-validation.</p>
+          <a href="https://github.com/avinashndatascientist/Projects/tree/main/Fraud%20Transaction%20Prediction" target="_blank" rel="noopener">View on GitHub →</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education &amp; Certifications</h2>
+      <div class="simple">
+        <div class="when">May '23</div>
+        <div><p><strong>Bachelor of Commerce with Computer Applications</strong><br><span class="muted">PSG College of Arts &amp; Science</span></p></div>
+        <div class="when">2024</div>
+        <div><p><strong>Advanced Certification in Data Science &amp; AI</strong><br><span class="muted">IIT Madras, Intellipaat</span></p></div>
+        <div class="when">2024</div>
+        <div><p><strong>Generative AI with LLMs</strong><br><span class="muted">DeepLearning.AI, AWS</span></p></div>
+      </div>
+    </section>
+
+    <section id="leadership">
+      <h2>Positions of Responsibility</h2>
+      <div class="simple">
+        <div class="when">2020 – 23</div>
+        <div><p><strong>Chairperson</strong> <span class="muted">· Young Indians</span><br>Led strategic initiatives to empower youth leadership and promote thought leadership. Managed diverse verticals, including Innovation, Entrepreneurship, and Climate Change, fostering collaboration and a positive team culture.</p></div>
+        <div class="when">2020 – 23</div>
+        <div><p><strong>Event Organizer</strong> <span class="muted">· PSG CAS</span><br>Organized inter- and intra-college events, demonstrating effective communication and quick decision-making skills. Collaborated with teams to enhance participant experiences and ensure event execution success.</p></div>
+      </div>
+    </section>
+
+    <footer><a href="mailto:avinashxwork@gmail.com">avinashxwork@gmail.com</a> · References available on request · Last updated Dec 2026</footer>
+  </main>
+</div>
+</body>
+</html>
